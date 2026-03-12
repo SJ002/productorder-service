@@ -10,7 +10,6 @@ import com.example.productorder.repository.dto.ProductOrderDTO;
 import com.example.productorder.services.ProductOrderProducerService;
 import com.example.productorder.services.ProductOrderServiceImp;
 import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
-import jakarta.servlet.http.HttpServletRequest;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

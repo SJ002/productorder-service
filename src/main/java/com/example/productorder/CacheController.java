@@ -1,4 +1,4 @@
-package com.example.productorder.controller;
+package com.example.productorder;
 
 import com.example.productorder.cache.CacheInspectionService;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,6 +1,5 @@
 package com.example.productorder.services;
 
-import com.example.productorder.controller.ProductOrderController;
 import com.example.productorder.kafka.eventModel.OrderEventModel;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
