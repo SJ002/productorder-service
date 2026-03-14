@@ -33,10 +33,11 @@ class ProductOrderControllerTest {
     @Test
     void addOrder() {
         OrderModel orderModel = new OrderModel();
-        orderModel.setOrderId(11);
+        orderModel.setOrderId(12);
 
         productOrderServiceImp.saveProductOrder(orderModel);
-        Assertions.assertEquals(11,orderModel.getOrderId());
+        Assertions.assertEquals(12,orderModel.getOrderId());
+
     }
 
     @Test
